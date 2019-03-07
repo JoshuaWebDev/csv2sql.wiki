@@ -1,6 +1,6 @@
 # Bem vindo ao Wiki do **csv2sql**!
 
-O **CSV2SQL** é uma ferramenta criada para automatizar tarefas de migração de banco de dados de um SGBD qualquer para outro.
+O **CSV2SQL** é uma ferramenta criada para automatizar tarefas de migração de um banco de dados de um SGBD qualquer para outro.
 
 ## Pré-requisitos
 
